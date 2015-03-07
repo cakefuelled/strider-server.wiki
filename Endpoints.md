@@ -27,4 +27,4 @@
 |--------|
 |/users|
 |/users/:id|
-|/users/:id/members|
+|/users/:id/preferences|
