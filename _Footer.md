@@ -1,4 +1,3 @@
---------
 Strider Inventory Management
 
-_GNU AFFERO GENERAL PUBLIC LICENSE_
+_License AGPLv3_
