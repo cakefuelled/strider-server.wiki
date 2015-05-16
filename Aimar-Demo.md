@@ -1,7 +1,7 @@
 Demo Points:
 
 2 users, 1 organisation, 2 locations
-  * Login user 1
+  * Login user 1 [DONE]
   * Create inventory item 1, set a location A
   * Show QR code
 
